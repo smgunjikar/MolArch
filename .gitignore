@@ -1,0 +1,40 @@
+# Python bytecode and test/cache artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Build/package artifacts
+build/
+dist/
+*.egg-info/
+
+# Local research inputs and generated outputs: curate separately before publishing
+/data/
+/outputs/
+/release_staging/
+
+# Logs, temporary files and developer backups
+*.log
+*.tmp
+*.bak
+*.pre_*.bak
+*~
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
