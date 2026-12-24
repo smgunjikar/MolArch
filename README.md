@@ -12,6 +12,30 @@
 - The NMA66C ten-complex output bundle is maintained separately from the source package.
 - This is research software in active development. APIs may change before a stable 1.0 release.
 
+## Visualization gallery
+
+The following examples illustrate three current MolArch visualization workflows for a computationally docked beta-sitosterol acetate pose modeled against protein coordinates based on PDB entry [1AAP](https://www.rcsb.org/structure/1AAP). PDB 1AAP is the X-ray structure of the protease inhibitor domain of the amyloid beta-protein precursor; it is not itself a beta-sitosterol acetate crystal complex. The ligand placement shown here is computational, not an experimentally observed ligand pose. These renderings do not independently establish binding affinity, experimentally validated interactions, or biological activity.
+
+### GMA - integrated pocket visualization
+
+![GMA V3 integrated pocket visualization](assets/gallery/gma-integrated-pocket.png)
+
+GMA V3 presents the ligand and surrounding pocket context in an integrated structural view.
+
+### MIC - 2D interaction circuit
+
+![MIC V3 2D interaction circuit](assets/gallery/mic-2d-interaction-circuit.png)
+
+MIC V3 presents the molecular interaction representation in a two-dimensional circuit layout.
+
+### NMA - embedded molecular network
+
+![NMA66C embedded molecular network](assets/gallery/nma66c-embedded-network.png)
+
+NMA66C embeds the molecular interaction network in the protein structural context.
+
+Protein structure reference: Hynes et al. (1990), [PDB DOI](https://doi.org/10.2210/pdb1AAP/pdb). RCSB PDB archive data are available under [CC0 1.0](https://www.rcsb.org/pages/usage-policy); attribution to the original structure authors is encouraged. The source and redistribution status of the ligand input and derived docked pose remain subject to the project's provenance review.
+
 ## Installation from a source checkout
 
 Use Python 3.11 in a fresh environment. From the repository root:
@@ -62,7 +86,9 @@ A successful visualization or geometric contact calculation is not, by itself, e
 
 ## Data and provenance
 
-The source repository does not automatically include the local `data/` or `outputs/` directories. Example datasets and generated research outputs will be published separately only after their provenance and redistribution rights have been reviewed. See the release documentation when available.
+The repository excludes raw local `data/` directories and full `outputs/` directories. A small selection of rendered preview figures is included under `assets/gallery/` to illustrate current visualization capabilities.
+
+The provenance and redistribution review for the example molecular inputs, coordinates, and derived figures remains pending. The Apache 2.0 software license applies to the MolArch source code; it does not automatically grant rights to external molecular structures, datasets, coordinates, or generated figures. Verify applicable provenance and permissions before reusing or redistributing those materials.
 
 ## Contributing
 
